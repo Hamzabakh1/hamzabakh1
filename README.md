@@ -3,7 +3,8 @@
 
   <h1>Hamza Bakh</h1>
   <h3>Data Engineer · Analytics Engineer · BI & Data Infrastructure</h3>
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=50&amp;lines=Reliable+data+platforms;Trusted+analytics+%26+BI;From+raw+data+to+decisions" alt="Reliable data platforms, trusted analytics and BI, from raw data to decisions" />
+  
   <p>
     I design reliable data platforms that turn operational data into governed models,<br />
     trusted metrics and decision-ready analytics.
@@ -16,9 +17,13 @@
   </p>
 
   <p><strong>Open to data engineering, analytics engineering, BI and data-platform opportunities.</strong></p>
+<p><a href="#selected-work">Selected work</a> · <a href="#engineering-architecture">Architecture</a> · <a href="#technical-toolkit">Toolkit</a> · <a href="#contact">Contact</a></p>
 </div>
 
 ---
+![Animated data flow from sources to trusted decisions](https://raw.githubusercontent.com/Hamzabakh1/hamzabakh1/main/assets/data-flow.svg)
+
+**14 automated pipelines** across **5 client environments**. Across finance, operations and agritech projects: **~70% less reporting preparation time** and **~40% less financial consolidation time**.
 
 ## What I deliver
 
