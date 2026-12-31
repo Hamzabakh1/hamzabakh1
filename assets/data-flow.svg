@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+  <title id="title">From raw data to trusted decisions</title><desc id="desc">A moving data flow from sources through ingestion, models and analytics to decisions.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#102D4D"/></linearGradient><linearGradient id="flow"><stop stop-color="#2673BD"/><stop offset="1" stop-color="#63E5F1"/></linearGradient></defs>
+  <rect width="1000" height="240" rx="18" fill="url(#bg)"/><rect x="1" y="1" width="998" height="238" rx="17" fill="none" stroke="#285B84"/>
+  <g font-family="Arial, sans-serif"><text x="36" y="38" fill="#72BFF5" font-size="12" letter-spacing="3">DATA SYSTEMS / DELIVERY LENS</text><text x="36" y="68" fill="#F0F8FF" font-size="23" font-weight="700">From raw data to trusted decisions</text><text x="964" y="38" text-anchor="end" fill="#8AAFCB" font-size="12" letter-spacing="2">HAMZA BAKH</text></g>
+  <path d="M100 148 H900" fill="none" stroke="#285575" stroke-width="3" stroke-linecap="round"/><path d="M100 148 H900" fill="none" stroke="url(#flow)" stroke-width="1" opacity=".65"/>
+  <circle cx="100" cy="148" r="5" fill="#92F1FF"><animate attributeName="cx" from="100" to="900" dur="5s" repeatCount="indefinite"/></circle><circle cx="100" cy="148" r="3" fill="#58A6FF"><animate attributeName="cx" from="100" to="900" dur="5s" begin="-2.5s" repeatCount="indefinite"/></circle>
+  <g fill="#0B2238" stroke="#69C5FF" stroke-width="2"><circle cx="100" cy="148" r="9"/><circle cx="300" cy="148" r="9"/><circle cx="500" cy="148" r="9"/><circle cx="700" cy="148" r="9"/><circle cx="900" cy="148" r="9"/></g>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#E8F5FF" font-size="15" font-weight="700" letter-spacing="1"><text x="100" y="118">SOURCE</text><text x="300" y="118">INGEST</text><text x="500" y="118">MODEL</text><text x="700" y="118">SERVE</text><text x="900" y="118">DECIDE</text></g>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#A7C6DC" font-size="13"><text x="100" y="184">ERP · APIs · Files</text><text x="300" y="184">Pipelines · Orchestration</text><text x="500" y="184">Quality · Transform</text><text x="700" y="184">Metrics · BI</text><text x="900" y="184">Insight · Action</text></g>
+  <text x="500" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" letter-spacing="2" fill="#6FA6C9">RELIABILITY · CLARITY · IMPACT</text>
+</svg>
